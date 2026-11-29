@@ -1,0 +1,8 @@
+Sreya
+Email: sreya@example.com
+Junior Data Analyst
+
+Skills: Python, SQL, Excel, Pandas, NumPy, Power BI, Data Analysis, Machine Learning.
+Education: Bachelor of Science in Computer Science.
+Experience: 1 year experience in data analysis projects and internship.
+Projects: Created data dashboards and performed data cleaning using Python and Pandas.

@@ -1,0 +1,8 @@
+Alan
+Email: alan@example.com
+Python Developer Intern
+
+Skills: Python, Django, REST API, SQL, HTML, CSS, JavaScript, Git, Problem Solving.
+Education: B.Tech in Computer Science.
+Experience: Completed a 3-month Python Developer internship. Worked on a Django web application and REST API project.
+Projects: Built a student management system using Python, Django and MySQL.

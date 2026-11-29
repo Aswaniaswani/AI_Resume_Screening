@@ -1,0 +1,3 @@
+Python Developer Intern
+
+We are looking for a Python Developer Intern with knowledge of Python programming, Django, REST API, SQL, HTML, CSS and JavaScript. Candidates should have problem-solving skills and practical project or internship experience. Knowledge of Git is an advantage.
