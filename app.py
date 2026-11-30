@@ -93,11 +93,6 @@ def score_resumes(job_description, resume_texts):
 st.title("📄 AI Resume Screening & Ranking System")
 st.caption("Upload resumes, compare them with a job description, and review candidate matches.")
 
-# with st.sidebar:
-#     st.header("About this project")
-#     st.write("This internship project uses text extraction, keyword-based information extraction, TF-IDF and cosine similarity.")
-#     st.info("The score is a text-similarity estimate, not a hiring decision. Always review resumes manually.")
-
 st.subheader("1. Enter the job description")
 job_description = st.text_area(
     "Job description",
